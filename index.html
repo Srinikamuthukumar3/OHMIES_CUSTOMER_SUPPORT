@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ohmies Support & Customer Care</title>
+    <!-- SEO Optimization -->
+    <meta name="description" content="Reach out to the Ohmies team for customer care, support, and inquiries. We are here to help our farmers and community.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Ionicons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+    <!-- Premium background elements -->
+    <div class="background-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+
+    <main class="container">
+        <header class="header">
+            <h1 class="brand-name">Ohmies</h1>
+            <p class="subtitle">Customer Care & Support</p>
+        </header>
+
+        <section class="support-card glass-panel">
+            <h2>How can we help you?</h2>
+            <p class="card-desc">Fill out the form below and our team will get back to you shortly.</p>
+            
+            <form action="https://formsubmit.co/reachohmies@gmail.com" method="POST" class="support-form" id="supportForm">
+                <!-- Formsubmit configuration -->
+                <input type="hidden" name="_subject" value="New Ohmies Support Request!">
+                <input type="hidden" name="_captcha" value="false">
+                <input type="hidden" name="_template" value="table">
+                <!-- <input type="hidden" name="_next" value="https://yourwebsite.com/thank-you.html"> -->
+
+                <div class="form-group row">
+                    <div class="input-container">
+                        <label for="farmerName">Farmer's Name <span class="required">*</span></label>
+                        <input type="text" id="farmerName" name="Farmer's Name" required placeholder="e.g., John Doe">
+                    </div>
+                </div>
+
+                <div class="form-group row">
+                    <div class="input-container half">
+                        <label for="email">Email <span class="optional">(Optional)</span></label>
+                        <input type="email" id="email" name="Email" placeholder="your@email.com">
+                    </div>
+                    <div class="input-container half">
+                        <label for="phone">Phone Number <span class="required">*</span></label>
+                        <input type="tel" id="phone" name="Phone Number" required placeholder="+1 (555) 000-0000">
+                    </div>
+                </div>
+
+                <div class="form-group row">
+                    <div class="input-container half">
+                        <label for="residence">Residence <span class="required">*</span></label>
+                        <input type="text" id="residence" name="Residence" required placeholder="City, Region, or Farm Location">
+                    </div>
+                    <div class="input-container half">
+                        <label for="orderId">Order ID <span class="optional">(Optional)</span></label>
+                        <input type="text" id="orderId" name="Order ID" placeholder="#OHM-12345">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="issue">Type of Issue <span class="required">*</span></label>
+                    <div class="select-wrapper">
+                        <select id="issue" name="Issue Type" required>
+                            <option value="" disabled selected>Select an option</option>
+                            <option value="Delivery/Logistics">Delivery / Logistics</option>
+                            <option value="Product Quality">Product Quality</option>
+                            <option value="Billing/Payment">Billing / Payment</option>
+                            <option value="Account Updates">Account Updates</option>
+                            <option value="General Inquiry">General Inquiry</option>
+                            <option value="Other">Other</option>
+                        </select>
+                        <ion-icon name="chevron-down-outline" class="select-icon"></ion-icon>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="description">Detailed Description <span class="required">*</span></label>
+                    <textarea id="description" name="Description" rows="4" required placeholder="Please provide all the details regarding your issue..."></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn" id="submitBtn">
+                    <span>Submit Request</span>
+                    <ion-icon name="arrow-forward-outline"></ion-icon>
+                </button>
+            </form>
+        </section>
+
+        <section class="faq-section glass-panel">
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq-accordion">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        How long does it take for deliveries or responses?
+                        <span class="icon-wrap"><ion-icon name="add-outline" class="icon"></ion-icon></span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Our typical response time for support tickets is 24-48 hours. Deliveries are processed internally and usually dispatched within 3 business days depending on your region.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        What is an Order ID and where can I find it?
+                        <span class="icon-wrap"><ion-icon name="add-outline" class="icon"></ion-icon></span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Your Order ID is a unique number assigned to your purchase. You can find it in your confirmation email or by looking at the receipt/packing slip included with your delivery.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        How can I update my residence or contact details?
+                        <span class="icon-wrap"><ion-icon name="add-outline" class="icon"></ion-icon></span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Please select "Account Updates" in the support form above and provide your updated details in the description box along with your full name and phone number. Our team will verify and manually update your profile.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <footer class="footer">
+            <p>&copy; 2026 Ohmies Team. All rights reserved.</p>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
